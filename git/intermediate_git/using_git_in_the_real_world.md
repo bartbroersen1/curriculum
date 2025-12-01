@@ -6,6 +6,8 @@ The thing about Git is that, unless you've got a seriously impressive memory, yo
 
 To help you out, come back and refer to this lesson again when you're in trouble. We'll first cover a real-world example of a GitHub workflow used on this very project. The Additional Resources section below should also help you find high quality resources for when you need them later on.
 
+Special thanks to our new contributor Bart!
+
 ### Lesson overview
 
 This section contains a general overview of topics that you will learn in this lesson.
